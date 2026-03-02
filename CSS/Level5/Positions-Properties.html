@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>Position Proprties</title>
+</head>
+<style>
+    *{margin: 0;padding: 0; }
+    .box{ background-color: rosybrown;
+        height: 50px;
+        width: 50px;
+        margin: 5px;
+
+    }
+    #box1{
+        position: static;
+    }
+#box2{ position: relative;
+top: 20px;
+left: 75px;}
+#box3{
+    position: absolute;
+    left: 70px;
+}
+#box4{
+   position: fixed; left: 10px;
+}
+    
+</style>
+<body>
+    <div id="box1"class="box" >Box1</div>
+      <div id="box2"class="box">Box2</div>
+        <div id="box3"class="box">Box3</div>
+          <div id="box4"class="box">Box4</div>
+</body>
+</html>

@@ -1,0 +1,37 @@
+#box1{
+    background-color: rgb(33, 172, 33);
+    border-radius: 50%;
+    height: 100px;
+    width: 100px;
+}
+.box{
+    height: 100px;
+    width: 100px;
+    background-color: aquamarine; margin: 5px; display: inline-block;
+    
+   
+}
+#mainbox{
+    border: 5px solid;
+    margin: 5px;
+}
+#box5{
+    position: fixed; right: 10px;
+    
+}
+
+nav a {
+  text-decoration: none; margin: 55px;color: salmon; padding: 5px;
+}
+header{
+    background-color: brown;
+}
+*{
+    margin: 0; padding: 0;
+}
+footer{
+    position: fixed;
+    background-color: red;
+    bottom: 0px;
+    
+}

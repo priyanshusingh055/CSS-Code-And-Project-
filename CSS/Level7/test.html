@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test</title>
+</head>
+<style>
+    .ProgreesContainer{ height: 25px; width: 225px;
+        background-color: antiquewhite;
+        border: 2px solid black;
+        border-radius: 20px; position: relative;
+        left: 4%; }
+        .ProgressBar{
+            background-color: brown;
+            height: 100%;
+            border-radius: 20px;
+            animation: pro 5s   ;
+        }
+        @keyframes pro {
+            0%{width: 0%;}
+             90%{width: 95%;}
+              95%{width: 83%;}
+            100%{width: 100%;}
+        }
+</style>
+<body>
+     <div class="ProgreesContainer">
+        <div class="ProgressBar"></div>
+     </div>
+</body>
+</html>

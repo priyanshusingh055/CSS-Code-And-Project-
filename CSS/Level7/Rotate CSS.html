@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rotate</title>
+</head>
+<style>
+    .box{
+        height: 50px; width: 70px; background-color: blueviolet;
+        border: 3px solid black; position: relative;  top: 50px; left: 50px;
+        transition: all 0.5s ease-in;
+    }
+    .box:hover{
+        transform: rotate(45deg);
+    }
+  .box2{
+      height: 50px; width: 70px; background-color: brown;
+        border: 3px solid black; position: relative;  top: 60px; left: 100px;
+        transition: all 0.5s ease-in-out;
+  }
+  .box2:hover{
+    transform: rotate(150deg);
+  }
+     .box3{
+        height: 50px; width: 70px;background-color: hotpink;
+        border: 3px solid black; position: relative; left: 110px; top: 110px;
+        transition: all 1s ease-in-out ;
+     }
+     .box3:hover{
+        transform: scale(2);
+     }
+     .box4{ height: 70px; width: 70px; border: 3px solid black; 
+        transition: all 1s ease-in; 
+     
+     }
+     .box4:hover{
+        transform: translate(250px , 50px);
+     }
+     .box5{
+        height: 50px; width: 70px; border: 3px solid black; position: relative; left: 70px; top: 150px; transition: all ease-in 1s;
+        
+     }
+     .box5:hover{
+        transform: skew(45deg);
+     }
+</style>
+<body>
+    <div class="box">45 angle</div>
+    <div  class="box2">150 angle</div>
+    <!-- Css scale propertie-->
+    <div class="box3">scale</div>
+    <!-- translate -->
+    <div class="box4">Translate</div>
+    <!-- Skew-->
+    <div class="box5">Skew</div>
+    
+</body>
+</html>
